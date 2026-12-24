@@ -4,11 +4,11 @@ const Component = () => (
   <b>
     Crafted with ❤️ and boundless passion by
     <a
-      href="https://twitter.com/itmistakes_com"
+      href="https://alexkadyrov.com"
       target="_blank"
       rel="nofollow noopener noreferrer"
     >
-      {` Alex Web3 `}
+      {` Alex Kadyrov `}
     </a>
     for the crypto community
   </b>

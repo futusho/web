@@ -25,9 +25,6 @@
 - For new feature requests, provide a convincing reason to add this feature.
   Real-life business use-cases will be super helpful.
 
-- Feel free to join our [Discord Community](https://futusho.com/discord),
-  if you need further discussions with the core team.
-
 ## Workflow for Pull Requests
 
 - In order to contribute, please fork off of the `master` branch and make your
@@ -51,9 +48,8 @@
 - One of the supported browsers (Chrome, Opera, Firefox, Brave)
 - Installed and configured [MetaMask Extension](https://metamask.io/)
   in your browser
-- Some amount of
-  [test tokens](https://alexweb3.com/blockchain/how-to-obtain-crypto-tokens-for-testing-blockchain-applications/)
-  in your wallet to execute transactions on blockchain
+- Some amount of test tokens in your wallet to execute transactions on
+  blockchain
 - Text editor or IDE with installed EditorConfig extension
 
 ## For Windows users

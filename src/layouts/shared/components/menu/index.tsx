@@ -30,15 +30,6 @@ const Component = () => {
       <Menu.Menu position="right">
         <Menu.Item
           as="a"
-          href="https://futusho.com/discord"
-          content="Discord"
-          icon="discord"
-          target="_blank"
-          rel="nofollow noopener noreferrer"
-        />
-
-        <Menu.Item
-          as="a"
           href="/my"
           content="My Account"
           icon="user"
